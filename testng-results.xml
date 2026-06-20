@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-11T10:46:45 IST" name="Default suite" finished-at="2026-06-11T10:50:03 IST" duration-ms="197142">
+    <groups>
+    </groups>
+    <test started-at="2026-06-11T10:46:45 IST" name="Default test" finished-at="2026-06-11T10:50:03 IST" duration-ms="197142">
+      <class name="com.CsvData.DataDrivenTest">
+        <test-method is-config="true" signature="Setup()[pri:0, instance:com.CsvData.DataDrivenTest@7c6908d7]" started-at="2026-06-11T10:46:45 IST" name="Setup" finished-at="2026-06-11T10:46:56 IST" duration-ms="10995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Setup -->
+        <test-method signature="locatorsTestingBlog()[pri:0, instance:com.CsvData.DataDrivenTest@7c6908d7]" started-at="2026-06-11T10:46:57 IST" name="locatorsTestingBlog" finished-at="2026-06-11T10:50:02 IST" duration-ms="185004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locatorsTestingBlog -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.CsvData.DataDrivenTest@7c6908d7]" started-at="2026-06-11T10:50:02 IST" name="tearDown" finished-at="2026-06-11T10:50:03 IST" duration-ms="1002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.CsvData.DataDrivenTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
